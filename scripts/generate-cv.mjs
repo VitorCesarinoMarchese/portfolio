@@ -49,7 +49,6 @@ function renderCv(locale) {
   .period { white-space: nowrap; font-size: 9pt; }
   .project-url { font-size: 8.5pt; margin: 1pt 0 2pt; }
   .skills p { margin: 3pt 0; }
-  .education p { margin: 2pt 0; }
 </style>
 </head>
 <body>
@@ -76,7 +75,7 @@ ${section(labels[locale].projects, cvContent.projects.map((entry) => {
     </article>`
   }).join(''))}
 ${section(labels[locale].skills, `<div class="skills">${skillGroups.map((group) => `<p><strong>${t(group.title)}:</strong> ${escape(group.items.map((item) => item[locale]).join(', '))}</p>`).join('')}<p><strong>${escape(labels[locale].languages)}:</strong> ${t(cvContent.languages)}</p></div>`)}
-${section(labels[locale].education, `<div class="education">${cvContent.education.map((entry) => `<article><h3>${escape(entry.institution)} | ${t(entry.degree)}</h3><p>${t(entry.period)}</p></article>`).join('')}</div>`)}
+${section(labels[locale].education, `<div class="education">${cvContent.education.map((entry) => `<article><div class="entry-header"><h3>${escape(entry.institution)} | ${t(entry.degree)}</h3><span class="period">${t(entry.period)}</span></div></article>`).join('')}</div>`)}
 </main>
 </body>
 </html>`

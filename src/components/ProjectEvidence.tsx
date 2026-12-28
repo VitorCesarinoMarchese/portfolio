@@ -54,7 +54,7 @@ export function ProjectEvidence({ projectId, locale }: { projectId: string; loca
         </figure>
         <details className="case-study">
           <summary>{pt ? 'Instalação, segurança de arquivos e testes' : 'Installation, file safety & tests'}</summary>
-          <p className="release-status">{pt ? 'Pré-lançamento · primeira alfa em preparação. Ainda não há versão pública para download.' : 'Pre-release · first alpha in preparation. No public release download yet.'}</p>
+          <p className="release-status">{pt ? 'Versões alfa disponíveis para download no GitHub.' : 'Alpha releases available to download on GitHub.'}</p>
           <h5>{pt ? 'Executar a partir do código' : 'Run from source'}</h5>
           <p>{pt ? 'Requer Linux com sessão gráfica, Rust 1.98 ou mais recente e as dependências gráficas descritas no guia. Na raiz do repositório:' : 'Requires a graphical Linux session, Rust 1.98 or newer, and the graphics dependencies in the guide. From the repository root:'}</p>
           <pre><code>cargo run --manifest-path native/Cargo.toml --locked</code></pre>

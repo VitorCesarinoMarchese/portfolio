@@ -77,8 +77,8 @@ export const projects: PortfolioProject[] = [
     area: 'systems',
     title: { en: 'PlumCrate', pt: 'PlumCrate' },
     description: {
-      en: 'An open-source Sims 4 mod manager for Linux, written in Rust. First alpha in development.',
-      pt: 'Gerenciador de mods do The Sims 4 para Linux, de código aberto e escrito em Rust. Primeira versão alfa em desenvolvimento.',
+      en: 'An open-source Sims 4 mod manager for Linux, written in Rust. Alpha releases available.',
+      pt: 'Gerenciador de mods do The Sims 4 para Linux, de código aberto e escrito em Rust. Versões alfa disponíveis.',
     },
     details: {
       en: 'Browse a local mod library, import folders or ZIPs, enable and disable mods, and restore items from trash. CurseForge integration adds discovery, browser-assisted installation, and update checks. The AppImage updater verifies downloads and preserves the previous version for rollback.',
@@ -234,7 +234,7 @@ export const cvInfo = {
     en: '/cv-en.pdf',
     pt: '/cv-pt.pdf',
   } satisfies Record<LocaleCode, string>,
-  lastUpdated: '2026-10',
+  lastUpdated: '2026-12',
 }
 
 export const getCvFileUrl = (locale: LocaleCode): string => cvInfo.files[locale] ?? cvInfo.files.en

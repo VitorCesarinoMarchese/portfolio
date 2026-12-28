@@ -3,14 +3,14 @@ import type { LocalizedText } from './portfolioContent.ts'
 export const cvContent = {
   phone: '+55 (11) 98755-1050',
   summary: {
-    en: 'Software Engineering student at FIAP and Software Development Intern at Genova. Build recruitment applications, WhatsApp integrations, and AI screening workflows with React, TypeScript, PostgreSQL, Supabase, and n8n. Previous freelance work with Next.js and Cypress. Seeking full stack opportunities, with personal projects in Rust and C++ on Linux.',
-    pt: 'Estudante de Engenharia de Software na FIAP e estagiário em Desenvolvimento de Software na Genova. Desenvolvo aplicações de recrutamento, integrações com WhatsApp e triagem com IA usando React, TypeScript, PostgreSQL, Supabase e n8n. Experiência freelance com Next.js e Cypress. Busco oportunidades full stack, com projetos pessoais em Rust e C++ no Linux.',
+    en: 'Software Engineering student at FIAP and Software Development Intern at Genova. Build recruitment applications, WhatsApp integrations, and AI screening workflows with React, TypeScript, PostgreSQL, Supabase, and n8n, and work on a customer service API in Go. Seeking full stack opportunities, with personal projects in Rust and C++ on Linux.',
+    pt: 'Estudante de Engenharia de Software na FIAP e estagiário em Desenvolvimento de Software na Genova. Desenvolvo aplicações de recrutamento, integrações com WhatsApp e triagem com IA usando React, TypeScript, PostgreSQL, Supabase e n8n, e trabalho em uma API de atendimento em Go. Busco oportunidades full stack, com projetos pessoais em Rust e C++ no Linux.',
   } satisfies LocalizedText,
   experience: [
     {
       id: 'genova',
       company: 'Genova',
-      stack: ['React', 'TypeScript', 'PostgreSQL', 'Supabase Edge Functions', 'n8n', 'Gupshup'],
+      stack: ['React', 'TypeScript', 'PostgreSQL', 'Supabase Edge Functions', 'Go', 'n8n', 'Gupshup'],
       role: {
         en: 'Software Development Intern',
         pt: 'Estagiário em Desenvolvimento de Software',
@@ -18,16 +18,20 @@ export const cvContent = {
       period: { en: 'Jul 2026 to present', pt: 'Jul 2026 até o presente' } satisfies LocalizedText,
       bullets: [
         {
-          en: 'Built WhatsApp outreach and messaging inside the recruitment portal using Gupshup, Supabase Edge Functions, and PostgreSQL, including incoming messages, delivery tracking, and recruiter replies.',
-          pt: 'Integrei comunicação por WhatsApp ao portal de recrutamento com Gupshup, Supabase Edge Functions e PostgreSQL, incluindo envio a candidatos, mensagens recebidas, status de entrega e respostas dos recrutadores.',
+          en: 'Built WhatsApp outreach and messaging inside the recruitment portal using Gupshup, Supabase Edge Functions, and PostgreSQL, with delivery tracking and recruiter replies.',
+          pt: 'Integrei comunicação por WhatsApp ao portal de recrutamento com Gupshup, Supabase Edge Functions e PostgreSQL, com status de entrega e respostas dos recrutadores.',
         },
         {
-          en: 'Developed AI candidate screening with vacancy lookups, conversation stages, and recruiter handoff. Added semantic checks and a correction attempt to guard against repetitive questions.',
-          pt: 'Desenvolvi triagem de candidatos com IA, consulta de vagas, etapas de conversa e transferência para recrutadores. Adicionei verificações semânticas e uma tentativa de correção para evitar perguntas repetitivas.',
+          en: 'Developed AI candidate screening with vacancy lookups, conversation stages, and recruiter handoff. Added semantic checks to prevent repetitive questions.',
+          pt: 'Desenvolvi triagem de candidatos com IA, consulta de vagas, etapas de conversa e transferência para recrutadores. Adicionei verificações semânticas para evitar perguntas repetitivas.',
         },
         {
-          en: 'Hardened PostgreSQL/Supabase message workers with duplicate-processing protection, retries, interrupted-job recovery, and ownership checks to coordinate automated and recruiter responses.',
-          pt: 'Reforcei o processamento de mensagens com PostgreSQL e Supabase, incluindo proteção contra duplicidade, retentativas, recuperação de tarefas interrompidas e controle das conversas entre IA e recrutadores.',
+          en: 'Hardened PostgreSQL/Supabase message workers with duplicate-processing protection, retries, and interrupted-job recovery.',
+          pt: 'Reforcei o processamento de mensagens com PostgreSQL e Supabase, incluindo proteção contra duplicidade, retentativas e recuperação de tarefas interrompidas.',
+        },
+        {
+          en: 'Contributed to migrating a customer service API from NestJS to Go, reducing its idle memory use.',
+          pt: 'Participei da migração de uma API de atendimento de NestJS para Go, reduzindo o consumo de memória em repouso.',
         },
       ] satisfies LocalizedText[],
     },
@@ -56,15 +60,15 @@ export const cvContent = {
     {
       id: 'plumcrate',
       description: {
-        en: 'Open-source Sims 4 mod manager for Linux in Rust with egui/eframe. Folder/ZIP imports, mod activation, recoverable trash, and CurseForge integration. AppImage updates verify downloads and support rollback. First alpha in development.',
-        pt: 'Gerenciador de mods do The Sims 4 para Linux em Rust com egui/eframe, de código aberto. Importação de pastas/ZIPs, ativação de mods, lixeira recuperável e integração com CurseForge. Atualizações do AppImage com verificação e reversão. Primeira alfa em desenvolvimento.',
+        en: 'Open-source Sims 4 mod manager for Linux in Rust with egui/eframe. Folder/ZIP imports, mod activation, recoverable trash, and CurseForge integration. AppImage updates verify downloads and support rollback. Alpha releases available on GitHub.',
+        pt: 'Gerenciador de mods do The Sims 4 para Linux em Rust com egui/eframe, de código aberto. Importação de pastas/ZIPs, ativação de mods, lixeira recuperável e integração com CurseForge. Atualizações do AppImage com verificação e reversão. Versões alfa disponíveis no GitHub.',
       } satisfies LocalizedText,
     },
     {
       id: 'larp',
       description: {
-        en: 'Experimental C++23 screen streaming over UDP with PipeWire, FFmpeg H.264, and SDL3. Adaptive bitrate, libsodium-authenticated sessions, and restart recovery verified between two Linux machines over Tailscale. Includes integration tests, sanitizers, and memory measurements.',
-        pt: 'Transmissão experimental de tela em C++23 sobre UDP com PipeWire, FFmpeg H.264 e SDL3. Bitrate adaptativo, sessões autenticadas com libsodium e recuperação após reinícios, verificados entre duas máquinas Linux via Tailscale. Inclui testes de integração, sanitizadores e medições de memória.',
+        en: 'Experimental C++23 screen streaming over UDP with PipeWire, FFmpeg H.264, and SDL3. Adaptive bitrate, libsodium-authenticated sessions, and restart recovery verified between two Linux machines over Tailscale. Includes integration tests and sanitizers.',
+        pt: 'Transmissão experimental de tela em C++23 sobre UDP com PipeWire, FFmpeg H.264 e SDL3. Bitrate adaptativo, sessões autenticadas com libsodium e recuperação após reinícios, verificados entre duas máquinas Linux via Tailscale. Inclui testes de integração e sanitizadores.',
       } satisfies LocalizedText,
     },
   ],
