@@ -30,8 +30,8 @@ export const cvContent = {
           pt: 'Reforcei o processamento de mensagens com PostgreSQL e Supabase, incluindo proteção contra duplicidade, retentativas e recuperação de tarefas interrompidas.',
         },
         {
-          en: 'Contributed to migrating a customer service API from NestJS to Go, reducing its idle memory use.',
-          pt: 'Participei da migração de uma API de atendimento de NestJS para Go, reduzindo o consumo de memória em repouso.',
+          en: 'Contributed to migrating a customer service API from NestJS to Go, cutting idle memory from 108 MB to 19 MB.',
+          pt: 'Participei da migração de uma API de atendimento de NestJS para Go, reduzindo a memória em repouso de 108 MB para 19 MB.',
         },
       ] satisfies LocalizedText[],
     },
