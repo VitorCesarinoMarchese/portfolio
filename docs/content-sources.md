@@ -1,6 +1,6 @@
 # Content sources
 
-Reviewed on October 28, 2026. Updated on December 28, 2026: added the Go API migration at Genova, without internal figures, and PlumCrate's published alpha releases (v0.0.1-alpha.5 is the latest). The profile and CV target full stack roles with Linux and systems projects, as requested by Vitor.
+Reviewed on October 28, 2026. Updated on December 28, 2026: added the Go API migration at Genova, without internal figures, and PlumCrate's published alpha releases (v0.0.1-alpha.5 is the latest). n8n is omitted from the CVs and site at Vitor's request. The profile and CV target full stack roles with Linux and systems projects, as requested by Vitor.
 
 ## Employment and background
 

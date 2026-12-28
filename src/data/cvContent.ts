@@ -3,14 +3,14 @@ import type { LocalizedText } from './portfolioContent.ts'
 export const cvContent = {
   phone: '+55 (11) 98755-1050',
   summary: {
-    en: 'Software Engineering student at FIAP and Software Development Intern at Genova. Build recruitment applications, WhatsApp integrations, and AI screening workflows with React, TypeScript, PostgreSQL, Supabase, and n8n, and work on a customer service API in Go. Seeking full stack opportunities, with personal projects in Rust and C++ on Linux.',
-    pt: 'Estudante de Engenharia de Software na FIAP e estagiário em Desenvolvimento de Software na Genova. Desenvolvo aplicações de recrutamento, integrações com WhatsApp e triagem com IA usando React, TypeScript, PostgreSQL, Supabase e n8n, e trabalho em uma API de atendimento em Go. Busco oportunidades full stack, com projetos pessoais em Rust e C++ no Linux.',
+    en: 'Software Engineering student at FIAP and Software Development Intern at Genova. Build recruitment applications, WhatsApp integrations, and AI screening workflows with React, TypeScript, PostgreSQL, and Supabase, and work on a customer service API in Go. Seeking full stack opportunities, with personal projects in Rust and C++ on Linux.',
+    pt: 'Estudante de Engenharia de Software na FIAP e estagiário em Desenvolvimento de Software na Genova. Desenvolvo aplicações de recrutamento, integrações com WhatsApp e triagem com IA usando React, TypeScript, PostgreSQL e Supabase, e trabalho em uma API de atendimento em Go. Busco oportunidades full stack, com projetos pessoais em Rust e C++ no Linux.',
   } satisfies LocalizedText,
   experience: [
     {
       id: 'genova',
       company: 'Genova',
-      stack: ['React', 'TypeScript', 'PostgreSQL', 'Supabase Edge Functions', 'Go', 'n8n', 'Gupshup'],
+      stack: ['React', 'TypeScript', 'PostgreSQL', 'Supabase Edge Functions', 'Go', 'Gupshup'],
       role: {
         en: 'Software Development Intern',
         pt: 'Estagiário em Desenvolvimento de Software',
