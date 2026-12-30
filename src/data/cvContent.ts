@@ -65,10 +65,10 @@ export const cvContent = {
       } satisfies LocalizedText,
     },
     {
-      id: 'larp',
+      id: 'cloudy',
       description: {
-        en: 'Experimental C++23 screen streaming over UDP with PipeWire, FFmpeg H.264, and SDL3. Adaptive bitrate, libsodium-authenticated sessions, and restart recovery verified between two Linux machines over Tailscale. Includes integration tests and sanitizers.',
-        pt: 'Transmissão experimental de tela em C++23 sobre UDP com PipeWire, FFmpeg H.264 e SDL3. Bitrate adaptativo, sessões autenticadas com libsodium e recuperação após reinícios, verificados entre duas máquinas Linux via Tailscale. Inclui testes de integração e sanitizadores.',
+        en: 'Open-source Linux screen-sharing app, with C++23 streaming and a Rust/egui interface. H.264 over UDP at up to 1080p and 60 FPS for up to eight viewers, with adaptive bitrate, packet-loss recovery, and libsodium-encrypted sessions. CI with sanitizers. AppImage available on GitHub.',
+        pt: 'App de compartilhamento de tela para Linux em C++23 e Rust/egui, de código aberto. H.264 sobre UDP em até 1080p e 60 FPS, para até oito espectadores. Bitrate adaptativo, recuperação de pacotes e sessões criptografadas com libsodium. CI com sanitizadores. AppImage no GitHub.',
       } satisfies LocalizedText,
     },
   ],

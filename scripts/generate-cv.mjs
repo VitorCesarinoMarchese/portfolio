@@ -70,7 +70,7 @@ ${section(labels[locale].projects, cvContent.projects.map((entry) => {
     if (!project) throw new Error(`Missing portfolio project: ${entry.id}`)
     return `<article>
       <h3>${t(project.title)}</h3>
-      <p class="project-url">${link(project.repoUrl, project.repoUrl.replace('https://', ''))}${project.liveUrl ? ` · ${link(project.liveUrl, new URL(project.liveUrl).hostname)}` : ''}</p>
+      <p class="project-url">${link(project.repoUrl, project.repoUrl.replace('https://', ''))}${project.liveUrl && new URL(project.liveUrl).hostname !== 'github.com' ? ` · ${link(project.liveUrl, new URL(project.liveUrl).hostname)}` : ''}</p>
       <p>${t(entry.description)}</p>
     </article>`
   }).join(''))}

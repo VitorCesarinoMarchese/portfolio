@@ -3,7 +3,7 @@ import type { AppViewProps } from './PortfolioViews.tsx'
 import { ProjectEvidence } from './ProjectEvidence.tsx'
 import { setProjectFocus, useProjectFocus } from '../hooks/useProjectFocus.ts'
 
-const projectOrder = ['chat-terminal', 'Exchange_of_Currencies', 'portfolio', 'larp', 'plumcrate']
+const projectOrder = ['chat-terminal', 'Exchange_of_Currencies', 'portfolio', 'cloudy', 'plumcrate']
 const projectAreas: ProjectArea[] = ['web', 'systems']
 
 export function ProjectGallery({ locale, translate }: AppViewProps) {
