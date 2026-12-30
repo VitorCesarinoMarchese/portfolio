@@ -1,11 +1,11 @@
 import type { LocaleCode } from '../data/portfolioContent.ts'
 
-const larpSource = 'https://github.com/VitorCesarinoMarchese/larp/blob/677b7d9076984d7d3f95266290883fd9cee6fc6d'
+const cloudySource = 'https://github.com/VitorCesarinoMarchese/cloudy/blob/677b7d9076984d7d3f95266290883fd9cee6fc6d'
 const plumSource = 'https://github.com/VitorCesarinoMarchese/PlumCrate/blob/2986334ebef2a471534f62c7f38f48254d8e1f60'
 
 export function ProjectEvidence({ projectId, locale }: { projectId: string; locale: LocaleCode }) {
   const pt = locale === 'pt'
-  if (projectId === 'larp') {
+  if (projectId === 'cloudy') {
     return (
       <div className="project-evidence">
         <figure className="architecture">
@@ -13,14 +13,14 @@ export function ProjectEvidence({ projectId, locale }: { projectId: string; loca
           <div className="architecture-machines">
             <div><strong>{pt ? 'Linux · emissor' : 'Linux · sender'}</strong><ol><li>{pt ? 'Captura PipeWire' : 'PipeWire capture'}</li><li>FFmpeg · H.264</li></ol></div>
             <span className="architecture-transport">UDP / Tailscale <span aria-hidden="true">→</span><small>libsodium</small></span>
-            <div><strong>{pt ? 'Linux · receptor' : 'Linux · receiver'}</strong><ol><li>{pt ? 'Remontagem e decodificação' : 'Reassembly & decode'}</li><li>{pt ? 'Exibição SDL3' : 'SDL3 display'}</li></ol></div>
+            <div><strong>{pt ? 'Linux · receptor' : 'Linux · receiver'}</strong><ol><li>{pt ? 'Remontagem e decodificação' : 'Reassembly & decode'}</li><li>{pt ? 'Exibição no app' : 'Display in the app'}</li></ol></div>
           </div>
           <p className="architecture-feedback">← {pt ? 'Feedback do receptor ajusta o bitrate do emissor' : 'Receiver feedback adjusts the sender bitrate'}</p>
         </figure>
         <details className="case-study">
           <summary>{pt ? 'Testes, método e limitações' : 'Tests, method & limitations'}</summary>
           <h5>{pt ? 'Duas máquinas Linux via Tailscale' : 'Two Linux machines over Tailscale'}</h5>
-          <p>{pt ? 'Execução Release de 3 de outubro de 2026, com vídeo H.264 sintético. Estas medições foram coletadas no projeto e estão acompanhadas dos logs originais.' : 'Release run on October 3, 2026, using synthetic H.264 video. These measurements were collected in the project and are backed by the original logs.'}</p>
+          <p>{pt ? 'Execução Release de 3 de outubro de 2026, com vídeo H.264 sintético em 320×180, em uma versão anterior, quando o projeto se chamava L.A.R.P. Estas medições foram coletadas no projeto e estão acompanhadas dos logs originais.' : 'Release run on October 3, 2026, using synthetic 320×180 H.264 video, on an earlier version, when the project was called L.A.R.P. These measurements were collected in the project and are backed by the original logs.'}</p>
           <dl className="evidence-metrics">
             <div><dt>{pt ? 'Meta de envio' : 'Sender target'}</dt><dd>30 FPS</dd></div>
             <div><dt>{pt ? 'Frames exibidos' : 'Frames presented'}</dt><dd>900 / 900</dd></div>
@@ -34,12 +34,12 @@ export function ProjectEvidence({ projectId, locale }: { projectId: string; loca
           <pre><code>{`python3 benchmarks/render.py build-release --frames 900 --fps 30 \
   --bind RECEIVER_TAILSCALE_IP --remote user@SENDER_TAILSCALE_IP \
   --remote-build /path/to/sender/build-release`}</code></pre>
-          <p className="evidence-caveat">{pt ? 'Ainda não há vídeo gravado da demonstração, medição de uso de CPU ou latência de ponta a ponta. Algumas execuções com sanitizadores perderam frames; a causa não foi isolada. Windows não está implementado e a validação NVIDIA está bloqueada por vazamentos no driver.' : 'A recorded demonstration, CPU utilization, and end-to-end latency measurements are still missing. Some sanitizer runs lost frames; the cause was not isolated. Windows is unimplemented and NVIDIA acceptance is blocked by driver leaks.'}</p>
+          <p className="evidence-caveat">{pt ? 'Ainda não há vídeo gravado da demonstração nem medição de latência de ponta a ponta. Algumas execuções com sanitizadores perderam frames; a causa não foi isolada. O suporte ao Windows está em desenvolvimento. A codificação NVIDIA funciona, com um pequeno vazamento de memória documentado no driver.' : 'A recorded demonstration and end-to-end latency measurements are still missing. Some sanitizer runs lost frames; the cause was not isolated. Windows support is in development. NVIDIA encoding works, with a small, documented memory leak in the driver.'}</p>
           <div className="evidence-links">
-            <a href={`${larpSource}/docs/rendering.md#two-machine-tailscale-acceptance-on-2026-10-03`} target="_blank" rel="noreferrer">{pt ? 'Método e resultados' : 'Method & results'}</a>
-            <a href={`${larpSource}/benchmarks/results/milestone-six-tailscale-release.log`} target="_blank" rel="noreferrer">{pt ? 'Log original' : 'Original log'}</a>
-            <a href={`${larpSource}/docs/adaptive.md`} target="_blank" rel="noreferrer">{pt ? 'Teste de perda de pacotes' : 'Packet-loss test'}</a>
-            <a href={`${larpSource}/docs/session-verification.md`} target="_blank" rel="noreferrer">{pt ? 'Recuperação de sessões' : 'Session recovery'}</a>
+            <a href={`${cloudySource}/docs/rendering.md#two-machine-tailscale-acceptance-on-2026-10-03`} target="_blank" rel="noreferrer">{pt ? 'Método e resultados' : 'Method & results'}</a>
+            <a href={`${cloudySource}/benchmarks/results/milestone-six-tailscale-release.log`} target="_blank" rel="noreferrer">{pt ? 'Log original' : 'Original log'}</a>
+            <a href={`${cloudySource}/docs/adaptive.md`} target="_blank" rel="noreferrer">{pt ? 'Teste de perda de pacotes' : 'Packet-loss test'}</a>
+            <a href={`${cloudySource}/docs/session-verification.md`} target="_blank" rel="noreferrer">{pt ? 'Recuperação de sessões' : 'Session recovery'}</a>
           </div>
         </details>
       </div>

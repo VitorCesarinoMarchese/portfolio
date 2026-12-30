@@ -61,8 +61,8 @@ export const profile = {
       pt: 'Sou desenvolvedor de software em São Paulo, estudante de Engenharia de Software na FIAP e estagiário em Desenvolvimento de Software na Genova desde julho de 2026. Desenvolvo ferramentas de recrutamento e operações internas com React, TypeScript, PostgreSQL e Supabase, incluindo comunicação por WhatsApp e triagem de candidatos com IA.',
     },
     {
-      en: 'My current projects include PlumCrate, a Sims 4 mod manager for Linux written in Rust, and L.A.R.P., an experimental C++ screen-streaming protocol. I also build web apps and APIs, including a Go terminal chat client with a TypeScript backend.',
-      pt: 'Meus projetos atuais incluem o PlumCrate, um gerenciador de mods do The Sims 4 para Linux escrito em Rust, e o L.A.R.P., um protocolo experimental de transmissão de tela em C++. Também desenvolvo aplicações web e APIs, incluindo um cliente de chat no terminal em Go com backend TypeScript.',
+      en: 'My current projects include PlumCrate, a Sims 4 mod manager for Linux written in Rust, and Cloudy, a screen-sharing app for Linux built with C++ and Rust. I also build web apps and APIs, including a Go terminal chat client with a TypeScript backend.',
+      pt: 'Meus projetos atuais incluem o PlumCrate, um gerenciador de mods do The Sims 4 para Linux escrito em Rust, e o Cloudy, um app de compartilhamento de tela para Linux feito em C++ e Rust. Também desenvolvo aplicações web e APIs, incluindo um cliente de chat no terminal em Go com backend TypeScript.',
     },
     {
       en: 'Previously, I worked as a freelance frontend developer at Westpoint with React, Next.js, and Cypress. I\'m interested in full stack opportunities where I can build useful software and keep developing my knowledge of Linux, networking, and systems programming. I speak Portuguese and English.',
@@ -90,19 +90,21 @@ export const projects: PortfolioProject[] = [
     repoUrl: 'https://github.com/VitorCesarinoMarchese/PlumCrate',
   },
   {
-    id: 'larp',
+    id: 'cloudy',
     area: 'systems',
-    title: { en: 'L.A.R.P.', pt: 'L.A.R.P.' },
+    title: { en: 'Cloudy', pt: 'Cloudy' },
     description: {
-      en: 'An experimental Linux screen-streaming protocol in C++23 with H.264 video over UDP.',
-      pt: 'Protocolo experimental de transmissão de tela no Linux em C++23, com vídeo H.264 sobre UDP.',
+      en: 'A Linux app for sharing your screen with friends, with C++23 streaming and a Rust interface.',
+      pt: 'App para Linux que compartilha sua tela com amigos, com transmissão em C++23 e interface em Rust.',
     },
     details: {
-      en: 'PipeWire capture, FFmpeg encoding, and SDL3 playback connect through adaptive bitrate and receiver feedback. Authenticated sessions support recovery after network interruptions and process restarts. Verified between two Linux machines over Tailscale. Windows support is pending; NVIDIA acceleration is implemented but acceptance is blocked by driver leaks.',
-      pt: 'Captura com PipeWire, codificação com FFmpeg e reprodução com SDL3, com bitrate adaptativo e feedback do receptor. Sessões autenticadas permitem recuperar a transmissão após interrupções de rede e reinícios dos processos. Verificado entre duas máquinas Linux via Tailscale. O suporte ao Windows está pendente; a aceleração NVIDIA está implementada, mas sua validação está bloqueada por vazamentos no driver.',
+      en: 'Share a code and up to eight friends can watch, at up to 1080p and 60 FPS. H.264 video travels over UDP in encrypted sessions, with adaptive bitrate, resending of lost packets, and recovery after interruptions. It encodes on NVIDIA, Intel, or AMD graphics, or on the CPU. Tested between two Linux PCs over Tailscale; AMD is untested. There is no sound yet, and Windows support is in development. The project was previously called L.A.R.P.',
+      pt: 'Compartilhe um código e até oito amigos podem assistir, em até 1080p e 60 FPS. O vídeo H.264 é enviado por UDP em sessões criptografadas, com bitrate adaptativo, reenvio de pacotes perdidos e recuperação após interrupções. A codificação usa placas NVIDIA, Intel ou AMD, ou a CPU. Testado entre dois PCs Linux via Tailscale; AMD ainda não foi testada. Ainda não há som, e o suporte ao Windows está em desenvolvimento. O projeto se chamava L.A.R.P.',
     },
-    stack: ['C++23', 'UDP', 'FFmpeg', 'PipeWire', 'SDL3', 'libsodium'],
-    repoUrl: 'https://github.com/VitorCesarinoMarchese/larp',
+    stack: ['C++23', 'Rust', 'UDP', 'FFmpeg', 'PipeWire', 'egui', 'libsodium'],
+    repoUrl: 'https://github.com/VitorCesarinoMarchese/cloudy',
+    liveUrl: 'https://github.com/VitorCesarinoMarchese/cloudy/releases/latest',
+    liveLinkLabel: { en: 'Download for Linux', pt: 'Baixar para Linux' },
   },
   {
     id: 'Exchange_of_Currencies',
