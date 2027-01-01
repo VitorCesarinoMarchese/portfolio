@@ -190,7 +190,7 @@ export const skillGroups: SkillGroup[] = [
       en: 'Data',
       pt: 'Dados',
     },
-    items: ['PostgreSQL', 'SQLite', 'MongoDB', 'Supabase'].map((item) => ({ en: item, pt: item })),
+    items: ['PostgreSQL', 'SQLite', 'Supabase'].map((item) => ({ en: item, pt: item })),
   },
   {
     id: 'systems',
