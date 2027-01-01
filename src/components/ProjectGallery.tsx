@@ -1,9 +1,10 @@
 import { getLocalizedText, projects, type ProjectArea } from '../data/portfolioContent.ts'
 import type { AppViewProps } from './PortfolioViews.tsx'
 import { ProjectEvidence } from './ProjectEvidence.tsx'
+import { ProjectMedia } from './ProjectMedia.tsx'
 import { setProjectFocus, useProjectFocus } from '../hooks/useProjectFocus.ts'
 
-const projectOrder = ['chat-terminal', 'Exchange_of_Currencies', 'portfolio', 'cloudy', 'plumcrate']
+const projectOrder = ['chat-terminal', 'portfolio', 'cloudy', 'plumcrate']
 const projectAreas: ProjectArea[] = ['web', 'systems']
 
 export function ProjectGallery({ locale, translate }: AppViewProps) {
@@ -26,15 +27,20 @@ export function ProjectGallery({ locale, translate }: AppViewProps) {
             <article key={project.id} className="project-entry" id={`project-${project.id}`}>
               <div className="project-copy">
                 <h4 className="project-title">{getLocalizedText(project.title, locale)}</h4>
+                {project.status ? <p className="project-status">{getLocalizedText(project.status, locale)}</p> : null}
                 <p className="project-summary">{getLocalizedText(project.description, locale)}</p>
                 <div className="project-actions">
                   <a href={project.repoUrl} target="_blank" rel="noreferrer" className="project-primary-link">{translate('projects.source')}</a>
                   {project.liveUrl ? <a href={project.liveUrl} target="_blank" rel="noreferrer" className="project-secondary-link">{project.liveLinkLabel ? getLocalizedText(project.liveLinkLabel, locale) : translate('projects.demo')}</a> : null}
                 </div>
                 <ul className="project-stack">{project.stack.map((item) => <li key={item}>{item}</li>)}</ul>
-                <details className="project-description"><summary>{translate('site.projectDetails')}</summary><p className="project-detail">{getLocalizedText(project.details, locale)}</p></details>
               </div>
-              <ProjectEvidence projectId={project.id} locale={locale} />
+              <ProjectMedia projectId={project.id} locale={locale} />
+              <details className="project-description">
+                <summary>{translate('site.projectDetails')}</summary>
+                <p className="project-detail">{getLocalizedText(project.details, locale)}</p>
+                <ProjectEvidence projectId={project.id} locale={locale} />
+              </details>
             </article>
           ))}
         </section>

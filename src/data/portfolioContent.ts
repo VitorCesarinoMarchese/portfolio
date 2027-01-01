@@ -13,6 +13,7 @@ export interface PortfolioProject {
   area: ProjectArea
   id: string
   title: LocalizedText
+  status?: LocalizedText
   description: LocalizedText
   details: LocalizedText
   stack: string[]
@@ -61,8 +62,8 @@ export const profile = {
       pt: 'Sou desenvolvedor de software em São Paulo, estudante de Engenharia de Software na FIAP e estagiário em Desenvolvimento de Software na Genova desde julho de 2026. Desenvolvo ferramentas de recrutamento e operações internas com React, TypeScript, PostgreSQL e Supabase, incluindo comunicação por WhatsApp e triagem de candidatos com IA.',
     },
     {
-      en: 'My current projects include PlumCrate, a Sims 4 mod manager for Linux written in Rust, and Cloudy, a screen-sharing app for Linux built with C++ and Rust. I also build web apps and APIs, including a Go terminal chat client with a TypeScript backend.',
-      pt: 'Meus projetos atuais incluem o PlumCrate, um gerenciador de mods do The Sims 4 para Linux escrito em Rust, e o Cloudy, um app de compartilhamento de tela para Linux feito em C++ e Rust. Também desenvolvo aplicações web e APIs, incluindo um cliente de chat no terminal em Go com backend TypeScript.',
+      en: 'My current projects include PlumCrate, a Sims 4 mod manager for Linux written in Rust, and Cloudy, a screen-sharing app for Linux and Windows (beta) built with C++ and Rust. I also build web apps and APIs, including a Go terminal chat client with a TypeScript backend.',
+      pt: 'Meus projetos atuais incluem o PlumCrate, um gerenciador de mods do The Sims 4 para Linux escrito em Rust, e o Cloudy, um app de compartilhamento de tela para Linux e Windows (beta) feito em C++ e Rust. Também desenvolvo aplicações web e APIs, incluindo um cliente de chat no terminal em Go com backend TypeScript.',
     },
     {
       en: 'Previously, I worked as a freelance frontend developer at Westpoint with React, Next.js, and Cypress. I\'m interested in full stack opportunities where I can build useful software and keep developing my knowledge of Linux, networking, and systems programming. I speak Portuguese and English.',
@@ -76,15 +77,16 @@ export const projects: PortfolioProject[] = [
     id: 'plumcrate',
     area: 'systems',
     title: { en: 'PlumCrate', pt: 'PlumCrate' },
+    status: { en: 'Alpha for Linux', pt: 'Alfa para Linux' },
     description: {
-      en: 'An open-source Sims 4 mod manager for Linux, written in Rust. Alpha releases available.',
-      pt: 'Gerenciador de mods do The Sims 4 para Linux, de código aberto e escrito em Rust. Versões alfa disponíveis.',
+      en: 'A Sims 4 mod manager for Linux. It shows your mods by cover photo and turns each one on or off with a click.',
+      pt: 'Gerenciador de mods do The Sims 4 para Linux. Mostra os mods pela foto de capa e liga ou desliga cada um com um clique.',
     },
     details: {
-      en: 'Browse a local mod library, import folders or ZIPs, enable and disable mods, and restore items from trash. CurseForge integration adds discovery, browser-assisted installation, and update checks. The AppImage updater verifies downloads and preserves the previous version for rollback.',
-      pt: 'Organize uma biblioteca local de mods, importe pastas ou ZIPs, ative e desative mods e restaure itens da lixeira. A integração com o CurseForge permite descobrir mods, instalar com auxílio do navegador e verificar atualizações. O atualizador do AppImage verifica os downloads e preserva a versão anterior para reversão.',
+      en: 'Import folders or ZIPs, organize the real folders inside Mods, group mods into collections, and change many at once. Removed mods go to a trash you can restore from. With your own CurseForge API key, you can also search for mods, install them through the browser, and check for updates. The latest alpha opens the library faster.',
+      pt: 'Importe pastas ou ZIPs, organize as pastas reais dentro de Mods, agrupe mods em coleções e altere vários de uma vez. Mods removidos vão para uma lixeira e podem ser restaurados. Com sua própria chave de API do CurseForge, também dá para buscar mods, instalar pelo navegador e verificar atualizações. A alfa mais recente abre a biblioteca mais rápido.',
     },
-    stack: ['Rust', 'egui', 'eframe', 'Linux', 'AppImage'],
+    stack: ['Rust', 'egui', 'AppImage'],
     liveUrl: 'https://plumcrate.vercel.app/',
     liveLinkLabel: { en: 'Project website', pt: 'Site do projeto' },
     repoUrl: 'https://github.com/VitorCesarinoMarchese/PlumCrate',
@@ -93,70 +95,47 @@ export const projects: PortfolioProject[] = [
     id: 'cloudy',
     area: 'systems',
     title: { en: 'Cloudy', pt: 'Cloudy' },
+    status: { en: 'Linux, with Windows in beta', pt: 'Linux, com Windows em beta' },
     description: {
-      en: 'A Linux app for sharing your screen with friends, with C++23 streaming and a Rust interface.',
-      pt: 'App para Linux que compartilha sua tela com amigos, com transmissão em C++23 e interface em Rust.',
+      en: 'Share your screen and sound with friends. Send them a code, and encrypted video goes straight from your PC to theirs, with no account.',
+      pt: 'Compartilhe sua tela e seu som com amigos. Envie um código, e o vídeo criptografado vai direto do seu PC para o deles, sem criar conta.',
     },
     details: {
-      en: 'Share a code and up to eight friends can watch, at up to 1080p and 60 FPS. H.264 video travels over UDP in encrypted sessions, with adaptive bitrate, resending of lost packets, and recovery after interruptions. It encodes on NVIDIA, Intel, or AMD graphics, or on the CPU. Tested between two Linux PCs over Tailscale; AMD is untested. There is no sound yet, and Windows support is in development. The project was previously called L.A.R.P.',
-      pt: 'Compartilhe um código e até oito amigos podem assistir, em até 1080p e 60 FPS. O vídeo H.264 é enviado por UDP em sessões criptografadas, com bitrate adaptativo, reenvio de pacotes perdidos e recuperação após interrupções. A codificação usa placas NVIDIA, Intel ou AMD, ou a CPU. Testado entre dois PCs Linux via Tailscale; AMD ainda não foi testada. Ainda não há som, e o suporte ao Windows está em desenvolvimento. O projeto se chamava L.A.R.P.',
+      en: 'Up to eight friends can watch at once, at up to 1080p and 60 FPS. The bitrate drops when the connection is slow, and the stream recovers from lost packets and restarts. Streaming is written in C++23, the app in Rust, and the connection in Go. Sound and Windows arrived in v0.3.0-beta.1. Friends hear your games and music, but not Discord or other call apps.',
+      pt: 'Até oito amigos podem assistir ao mesmo tempo, em até 1080p e 60 FPS. O bitrate diminui quando a conexão está lenta, e a transmissão se recupera de pacotes perdidos e reinícios. A transmissão é escrita em C++23, o app em Rust e a conexão em Go. O som e o Windows chegaram na v0.3.0-beta.1. Os amigos ouvem seus jogos e músicas, mas não o Discord nem outros apps de chamada.',
     },
-    stack: ['C++23', 'Rust', 'UDP', 'FFmpeg', 'PipeWire', 'egui', 'libsodium'],
+    stack: ['C++23', 'Rust', 'Go', 'UDP', 'FFmpeg', 'PipeWire', 'libsodium'],
     repoUrl: 'https://github.com/VitorCesarinoMarchese/cloudy',
-    liveUrl: 'https://github.com/VitorCesarinoMarchese/cloudy/releases/latest',
-    liveLinkLabel: { en: 'Download for Linux', pt: 'Baixar para Linux' },
-  },
-  {
-    id: 'Exchange_of_Currencies',
-    area: 'web',
-    title: {
-      en: 'Currency Exchange',
-      pt: 'Câmbio de moedas',
-    },
-    description: {
-      en: 'Currency exchange app with USD/GBP wallets, live rates, and transaction history.',
-      pt: 'App de câmbio com carteiras em USD/GBP, taxas em tempo real e histórico de transações.',
-    },
-    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Node.js'],
-    details: {
-      en: 'Account registration and login connect each user to their wallets. Transaction history keeps past exchanges and balances available to review.',
-      pt: 'Cadastro e login conectam cada usuário às suas carteiras. O histórico permite consultar câmbios anteriores e saldos.',
-    },
-    repoUrl: 'https://github.com/VitorCesarinoMarchese/Exchange_of_Currencies',
+    liveUrl: 'https://github.com/VitorCesarinoMarchese/cloudy/releases',
+    liveLinkLabel: { en: 'Downloads', pt: 'Downloads' },
   },
   {
     id: 'chat-terminal',
     area: 'web',
-    title: {
-      en: 'Chat Terminal',
-      pt: 'Chat Terminal',
-    },
+    title: { en: 'Chat Terminal', pt: 'Chat Terminal' },
     description: {
-      en: 'A Go terminal chat client backed by a TypeScript API, JWT authentication, and persistent WebSocket messaging.',
-      pt: 'Cliente de chat no terminal em Go, com API TypeScript, autenticação JWT e mensagens persistentes via WebSocket.',
+      en: 'Real-time chat that runs in the terminal. Add a friend, talk live, and come back later to the full conversation.',
+      pt: 'Chat em tempo real que roda no terminal. Adicione um amigo, converse ao vivo e volte depois para a conversa completa.',
     },
-    stack: ['Go', 'TypeScript', 'WebSockets', 'Prisma', 'PostgreSQL', 'SQLite'],
+    stack: ['Go', 'TypeScript', 'WebSockets', 'PostgreSQL', 'Prisma', 'Docker'],
     details: {
-      en: 'A Go terminal client connects to a TypeScript API. WebSockets deliver messages in real time, with authentication, friend requests, and persistent chat history.',
-      pt: 'Um cliente de terminal em Go se conecta a uma API TypeScript. WebSockets entregam mensagens em tempo real, com autenticação, pedidos de amizade e histórico persistente.',
+      en: 'The client is written in Go and the API in TypeScript. After a network failure, the client reconnects and loads what it missed, without gaps or duplicates. Refresh tokens work only once, and the server saves each message before sending it. An end-to-end test runs two real clients and cuts the network in the middle of a chat.',
+      pt: 'O cliente é escrito em Go e a API em TypeScript. Após uma falha de rede, o cliente se reconecta e carrega o que perdeu, sem lacunas nem repetições. Os refresh tokens só funcionam uma vez, e o servidor salva cada mensagem antes de enviá-la. Um teste de ponta a ponta usa dois clientes reais e corta a rede no meio da conversa.',
     },
     repoUrl: 'https://github.com/VitorCesarinoMarchese/chat-terminal',
   },
   {
     id: 'portfolio',
     area: 'web',
-    title: {
-      en: 'Portfolio',
-      pt: 'Portfólio',
-    },
+    title: { en: 'Portfolio', pt: 'Portfólio' },
     description: {
-      en: 'A portfolio inspired by the KDE Plasma desktop environment.',
-      pt: 'Um portfólio inspirado no ambiente de desktop KDE Plasma.',
+      en: 'This site: a small KDE Plasma desktop in the browser, with windows you can drag and a 3D forest behind them.',
+      pt: 'Este site: um pequeno desktop KDE Plasma no navegador, com janelas que você pode arrastar e uma floresta 3D ao fundo.',
     },
-    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Three.js'],
+    stack: ['React', 'TypeScript', 'Three.js', 'Tailwind CSS'],
     details: {
-      en: 'Movable windows on desktop, labeled navigation on mobile, and content in English and Portuguese. The Three.js forest loads independently of the work.',
-      pt: 'Janelas móveis no desktop, navegação com rótulos no celular e conteúdo em inglês e português. A floresta em Three.js carrega de forma independente dos projetos.',
+      en: 'A plain scrolling view has the same content and does not load the 3D scene. Both views work in English and Portuguese, on desktop and mobile. Browser checks cover the links, languages, and layouts.',
+      pt: 'Uma visão contínua traz o mesmo conteúdo e não carrega a cena 3D. As duas visões funcionam em português e inglês, no computador e no celular. Verificações no navegador cobrem links, idiomas e layouts.',
     },
     liveUrl: 'https://www.vitorcesarinomarchese.site/',
     repoUrl: 'https://github.com/VitorCesarinoMarchese/portfolio',
@@ -211,7 +190,7 @@ export const skillGroups: SkillGroup[] = [
       en: 'Data',
       pt: 'Dados',
     },
-    items: ['PostgreSQL', 'SQLite', 'MongoDB', 'Supabase'].map((item) => ({ en: item, pt: item })),
+    items: ['PostgreSQL', 'SQLite', 'Supabase'].map((item) => ({ en: item, pt: item })),
   },
   {
     id: 'systems',

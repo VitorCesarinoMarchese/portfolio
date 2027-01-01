@@ -12,7 +12,7 @@ A KDE Plasma desktop portfolio with a Three.js wallpaper and direct project, con
 - Tray behavior to focus/minimize apps
 - Labeled mobile navigation in the main desktop view
 - Three.js wallpaper loads only in the desktop experience
-- Real PlumCrate screenshots and source-linked Cloudy test evidence
+- Real captures of the projects, and source-linked Cloudy test evidence
 - Bilingual content (English and Portuguese) with in-app language toggle
 - CV app with inline preview plus localized files (`cv-en.pdf` and `cv-pt.pdf`)
 - Projects app where `liveUrl` is optional (projects without demo only show source link)

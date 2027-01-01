@@ -61,7 +61,7 @@ export const resources = {
       },
       projects: {
         heading: 'Projects',
-        description: 'Web applications, APIs, Linux desktop tools, and networking. Choose which area to see first.',
+        description: 'Web applications, APIs, desktop apps, and networking. Choose which area to see first.',
         demo: 'Live demo',
         source: 'Source code',
       },
@@ -151,7 +151,7 @@ export const resources = {
       },
       projects: {
         heading: 'Projetos',
-        description: 'Aplicações web, APIs, ferramentas desktop para Linux e redes. Escolha qual área ver primeiro.',
+        description: 'Aplicações web, APIs, apps desktop e redes. Escolha qual área ver primeiro.',
         demo: 'Demonstração',
         source: 'Código-fonte',
       },
